@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ouyangjianping99-collab.github.io/photo-gallery/sitemap.xml
